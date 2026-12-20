@@ -13,6 +13,9 @@ export default async function EventDetailPage({ params }: { params: Promise<{ id
   return (
     <article className="container detail">
       <Link className="card-link" href="/events">← Back to events</Link>
+      <div className="detail-image">
+        <img src={event.image} alt={event.title} />
+      </div>
       <span className="tag" style={{ display: "block", width: "fit-content", marginTop: "24px" }}>{event.category}</span>
       <h1>{event.title}</h1>
       <p className="hero-copy">{event.description}</p>

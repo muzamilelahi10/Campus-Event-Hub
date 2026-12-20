@@ -73,6 +73,14 @@ h1, h2, h3 { margin-top: 0; }
 .view-link span { color: var(--primary); margin-left: 6px; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { min-height: 280px; display: flex; flex-direction: column; background: white; border: 1px solid var(--line); border-radius: 14px; padding: 24px; box-shadow: 0 12px 35px rgba(16,42,67,.05); transition: .22s ease; }
+.event-card-image { position: relative; height: 210px; overflow: hidden; border-radius: 14px 14px 0 0; background: #dfe7e3; }
+.event-card-image img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .35s ease; }
+.card:hover .event-card-image img { transform: scale(1.035); }
+.event-card-image .tag { position: absolute; left: 18px; top: 18px; background: rgba(255,255,255,.94); color: var(--navy); box-shadow: 0 8px 20px rgba(16,42,67,.10); }
+.featured-card-image { height: 178px; margin: -24px -24px 20px; border-radius: 14px 14px 0 0; }
+.event-card-content { display: flex; flex: 1; flex-direction: column; padding: 22px; }
+.event-grid .card { padding: 0; overflow: hidden; }
+.event-grid .card h3 { margin-top: 0; }
 .card:hover { transform: translateY(-5px); border-color: #bac9c2; box-shadow: 0 18px 45px rgba(16,42,67,.10); }
 .card-top { display: flex; justify-content: space-between; align-items: center; }
 .card-arrow { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--navy); }
@@ -94,6 +102,8 @@ h1, h2, h3 { margin-top: 0; }
 .page-banner p:last-child { margin: 0; color: #bdcbd5; }
 .events-section { padding: 58px 0 90px; }
 .detail { max-width: 820px; margin: 60px auto; background: white; border: 1px solid var(--line); border-radius: 18px; padding: 42px; box-shadow: 0 18px 55px rgba(16,42,67,.07); }
+.detail-image { height: 340px; margin: 26px -42px 30px; overflow: hidden; background: #dfe7e3; }
+.detail-image img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .detail h1 { color: var(--navy); font-family: var(--font-playfair), Georgia, serif; font-size: 52px; }
 .meta { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
 .meta span { background: #f3f6f4; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; color: var(--muted); }

@@ -10,6 +10,7 @@ type EventItem = {
   date: string;
   location: string;
   description: string;
+  image: string;
 };
 
 export default function EventExplorer({ events }: { events: EventItem[] }) {
@@ -36,11 +37,16 @@ export default function EventExplorer({ events }: { events: EventItem[] }) {
       <div className="grid event-grid">
         {filteredEvents.map((event) => (
           <article className="card" key={event.id}>
-            <span className="tag">{event.category}</span>
-            <h3>{event.title}</h3>
-            <p>{event.description}</p>
-            <p>{event.date} · {event.location}</p>
-            <Link className="card-link" href={`/events/${event.id}`}>View details →</Link>
+            <div className="event-card-image">
+              <img src={event.image} alt="" loading="lazy" />
+              <span className="tag">{event.category}</span>
+            </div>
+            <div className="event-card-content">
+              <h3>{event.title}</h3>
+              <p className="card-description">{event.description}</p>
+              <div className="card-meta"><span>{event.date}</span><span>{event.location}</span></div>
+              <Link className="card-link" href={`/events/${event.id}`}>View details</Link>
+            </div>
           </article>
         ))}
       </div>

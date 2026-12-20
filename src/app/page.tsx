@@ -49,6 +49,9 @@ export default function HomePage() {
         <div className="grid">
           {featured.map((event) => (
             <article className="card" key={event.id}>
+              <div className="event-card-image featured-card-image">
+                <img src={event.image} alt="" loading="lazy" />
+              </div>
               <div className="card-top">
                 <span className="tag">{event.category}</span>
                 <span className="card-arrow" aria-hidden="true">↗</span>
