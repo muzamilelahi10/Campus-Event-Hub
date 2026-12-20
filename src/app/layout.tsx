@@ -17,14 +17,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <header className="site-header">
           <Link className="brand" href="/" aria-label="Campus Event Hub home">
-            <span className="brand-mark">CE</span>
-            <span>Campus Event Hub</span>
+            <span className="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 7.5 12 3l8 4.5-8 4.5-8-4.5Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/>
+                <path d="M7 10v5.2c0 1.7 2.2 3.3 5 3.3s5-1.6 5-3.3V10M20 8v6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/>
+              </svg>
+            </span>
+            <span className="brand-copy"><strong>Campus</strong><small>EVENT HUB</small></span>
           </Link>
           <nav aria-label="Main navigation">
             <Link href="/">Home</Link>
             <Link href="/events">Events</Link>
             <Link href="/about">About</Link>
           </nav>
+          <Link className="header-action" href="/events">Explore events</Link>
         </header>
         <main>{children}</main>
         <footer>

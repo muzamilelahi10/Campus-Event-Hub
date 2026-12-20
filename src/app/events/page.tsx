@@ -3,11 +3,17 @@ import EventExplorer from "@/components/EventExplorer";
 
 export default function EventsPage() {
   return (
-    <section className="container section">
-      <p className="eyebrow">Campus calendar</p>
-      <h1 style={{ fontFamily: "var(--font-playfair)", fontSize: "52px", marginBottom: "8px" }}>Explore Events</h1>
-      <p className="hero-copy">Search and filter the complete event catalogue.</p>
-      <EventExplorer events={events} />
-    </section>
+    <>
+      <section className="page-banner">
+        <div className="container">
+          <p className="eyebrow"><span /> Campus calendar</p>
+          <h1>Explore Events</h1>
+          <p>Discover activities across campus and find the right experience for you.</p>
+        </div>
+      </section>
+      <section className="container events-section">
+        <EventExplorer events={events} />
+      </section>
+    </>
   );
 }
