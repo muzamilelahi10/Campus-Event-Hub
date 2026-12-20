@@ -1,0 +1,42 @@
+[
+  {
+    "id": "web-development-workshop",
+    "title": "Modern Web Development Workshop",
+    "category": "Technology",
+    "date": "January 18, 2027",
+    "time": "10:00 AM - 1:00 PM",
+    "location": "CS Lab 3",
+    "description": "A hands-on workshop covering Next.js, React Server Components, and modern deployment workflows.",
+    "details": "Participants will create a small component-based interface and learn how App Router separates server and client behavior."
+  },
+  {
+    "id": "innovation-meetup",
+    "title": "Student Innovation Meetup",
+    "category": "Networking",
+    "date": "January 22, 2027",
+    "time": "2:00 PM - 4:30 PM",
+    "location": "Innovation Hall",
+    "description": "Meet student founders, developers, designers, and mentors to discuss ideas and build teams.",
+    "details": "The meetup includes lightning pitches, collaborative idea tables, and guidance from faculty and industry mentors."
+  },
+  {
+    "id": "career-readiness",
+    "title": "Career Readiness Seminar",
+    "category": "Career",
+    "date": "February 2, 2027",
+    "time": "11:00 AM - 1:00 PM",
+    "location": "Auditorium A",
+    "description": "Improve interview skills, professional communication, and the quality of your technical portfolio.",
+    "details": "Recruiters and alumni will share practical advice on CVs, interviews, GitHub profiles, and internship applications."
+  },
+  {
+    "id": "photography-walk",
+    "title": "Campus Photography Walk",
+    "category": "Culture",
+    "date": "February 8, 2027",
+    "time": "4:00 PM - 6:00 PM",
+    "location": "Main Gate",
+    "description": "Explore campus architecture and develop practical composition and natural-light photography skills.",
+    "details": "No professional camera is required. Smartphone photography is welcome, and the session is open to beginners."
+  }
+]
