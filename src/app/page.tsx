@@ -8,7 +8,7 @@ export default function HomePage() {
       <section className="container hero">
         <div>
           <p className="eyebrow">Discover · Connect · Participate</p>
-          <h1>Make campus life memorable.</h1>
+          <h1>Discover your next campus experience.</h1>
           <p className="hero-copy">Find workshops, networking sessions, cultural activities, and career seminars happening across your campus.</p>
           <div className="actions">
             <Link className="button button-primary" href="/events">Browse events</Link>
